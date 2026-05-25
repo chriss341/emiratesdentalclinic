@@ -1,0 +1,35 @@
+# WordPress Core
+/wp-admin/
+/wp-includes/
+/wp-content/index.php
+/wp-content/languages/
+/wp-content/plugins/index.php
+/wp-content/themes/index.php
+/index.php
+/license.txt
+/readme.html
+/wp-*.php
+/xmlrpc.php
+
+# Configuration
+wp-config.php
+
+# Uploads (images, media - very big)
+wp-content/uploads/
+
+# Cache and temporary
+wp-content/cache/
+wp-content/upgrade/
+wp-content/backups/
+wp-content/backup-*/
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+.htaccess
+
+# LocalWP specific
+/local/
